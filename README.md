@@ -6,6 +6,8 @@ Windhawk mod. When you sign in to Windows with a Microsoft account, Settings and
 - your email shows as **Local Account**
 - your picture is the blank default Windows user picture
 
+![Settings with the mod on](screenshot.png)
+
 All three can be changed in the mod's settings. Your Microsoft account name and email are found by the mod itself, so there's nothing to fill in; add your real name or Windows user name under **Also hide** if they show up too.
 
 Nothing about your account changes: the mod only changes what Settings and Start draw, and turning it off puts everything back. Handy for screenshots and streams.
